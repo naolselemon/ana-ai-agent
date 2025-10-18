@@ -46,7 +46,7 @@ memory = ConversationBufferMemory(
 # ChatGroq LLM is used for generating responses
 llm = ChatGroq(
     groq_api_key=os.getenv("GROQ_API_KEY"),
-    model_name="llama3-70b-8192",   # you can swap for "llama3-8b-8192"
+    model_name="llama3-70b-8192", 
     temperature=0.7
 )
 
